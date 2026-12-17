@@ -1,0 +1,21 @@
+# 原始数据集与大体积缓存（请运行 src/download_db7.py 与 src/cache_features.py 本地生成）
+data/
+*.mat
+*.zip
+*.npz
+*.npy
+*.pt
+*.pth
+
+# 模拟测试临时结果（仅保留真实 NinaPro DB7 全量 22 人结果）
+results/**/*_demo*
+
+# Python 与系统临时文件
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
